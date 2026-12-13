@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مخبوزات رحيمة | Rahima Bakery — المدينة المنورة</title>
+<meta name="description" content="فطائر مشكلة بالكيلو، ورق عنب حامض وحار، حلويات ومخللات وصواني ضيافة من مخبوزات رحيمة في المدينة المنورة. نُعد لكم أفضل الضيافات لأجمل المناسبات — يُرجى الطلب قبل بيوم.">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#234d38;--green2:#2f6b4c;--gold:#c08a3e;--cream:#faf5ec;--paper:#fffdf8;--ink:#2b2118;--muted:#7a6a58;--wa:#25D366;--line:#eadfce}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Tajawal,sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.topbar{background:var(--green);color:#f3e9d7;text-align:center;padding:8px 16px;font-size:14px;font-weight:500}
+.topbar b{color:#f0c987}
+header{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:18px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;font-family:Amiri,serif;font-size:27px;font-weight:700;color:var(--green)}
+.brand img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.brand small{display:block;font-family:Tajawal;font-size:11px;letter-spacing:2px;color:var(--gold);font-weight:700}
+nav{display:flex;gap:22px;margin-inline-start:auto;font-weight:500}
+nav a:hover{color:var(--green2)}
+.hactions{display:flex;gap:10px;align-items:center}
+.icon-btn{position:relative;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--green);transition:.2s}
+.icon-btn:hover{border-color:var(--gold)}
+.icon-btn.wa{background:var(--wa);border-color:var(--wa);color:#fff}
+.cart-count{position:absolute;top:-4px;inset-inline-end:-4px;background:var(--gold);color:#fff;font-size:11px;font-weight:800;min-width:20px;height:20px;border-radius:999px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+.hero{position:relative;min-height:78vh;display:flex;align-items:center;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to left,rgba(20,40,28,.82) 0%,rgba(20,40,28,.55) 45%,rgba(20,40,28,.12) 100%)}
+.hero-in{position:relative;z-index:2;padding:90px 0;max-width:640px}
+.hero .kicker{color:#f0c987;font-weight:700;letter-spacing:1px;margin-bottom:10px}
+.hero h1{font-family:Amiri,serif;font-size:clamp(38px,6vw,64px);line-height:1.25;margin-bottom:16px}
+.hero p{font-size:18px;opacity:.94;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--gold);color:#fff;font-weight:800;padding:14px 30px;border-radius:999px;border:0;cursor:pointer;font-family:inherit;font-size:16px;transition:.2s}
+.btn:hover{filter:brightness(1.07);transform:translateY(-1px)}
+.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.75);color:#fff}
+.btn.wa{background:var(--wa)}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.trust span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:7px 16px;border-radius:999px;font-size:14px;font-weight:500}
+section{padding:70px 0 10px}
+.sec-head{text-align:center;margin-bottom:36px}
+.sec-head .kicker{color:var(--gold);font-weight:800;letter-spacing:1px;font-size:14px}
+.sec-head h2{font-family:Amiri,serif;font-size:clamp(30px,4.5vw,42px);color:var(--green)}
+.sec-head p{color:var(--muted);max-width:620px;margin:6px auto 0}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.cat{position:relative;border-radius:20px;overflow:hidden;height:250px;color:#fff;display:flex;align-items:flex-end}
+.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.5s}
+.cat:hover img{transform:scale(1.06)}
+.cat::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,40,28,.85),transparent 60%)}
+.cat div{position:relative;z-index:2;padding:20px}
+.cat h3{font-family:Amiri,serif;font-size:25px}
+.cat p{font-size:14px;opacity:.9}
+.cat .go{color:#f0c987;font-weight:800;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 38px -18px rgba(60,40,15,.35)}
+.card .ph{position:relative;height:205px;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .ph img{transform:scale(1.05)}
+.badge{position:absolute;top:12px;inset-inline-start:12px;background:var(--gold);color:#fff;font-size:12px;font-weight:800;padding:4px 12px;border-radius:999px;z-index:2}
+.card .bd{padding:18px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card h3{font-size:18px;font-weight:800;color:var(--green)}
+.card .ds{color:var(--muted);font-size:14px;flex:1}
+.opts{display:flex;flex-wrap:wrap;gap:7px}
+.opt{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:5px 13px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit;color:var(--muted);transition:.15s}
+.opt.sel{border-color:var(--green);background:var(--green);color:#fff}
+.card .ft{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px}
+.price{font-weight:800;color:var(--green);font-size:18px}
+.price small{color:var(--muted);font-weight:500;font-size:13px}
+.add{background:var(--green);color:#fff;border:0;border-radius:999px;padding:10px 20px;font-weight:800;cursor:pointer;font-family:inherit;font-size:14px;transition:.2s;display:inline-flex;gap:7px;align-items:center}
+.add:hover{background:var(--green2)}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.story img{border-radius:24px;height:440px;width:100%;object-fit:cover}
+.story h2{font-family:Amiri,serif;font-size:clamp(30px,4.5vw,42px);color:var(--green);margin-bottom:14px}
+.story p{color:var(--muted);margin-bottom:14px;font-size:17px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.chips span{border:1.5px solid var(--gold);color:var(--green);font-weight:700;padding:7px 16px;border-radius:999px;font-size:14px;background:#fff}
+footer{margin-top:80px;background:var(--green);color:#e9dfcd;padding:56px 0 30px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:34px;margin-bottom:36px}
+footer h4{font-family:Amiri,serif;font-size:21px;color:#fff;margin-bottom:12px}
+footer a{display:block;padding:3px 0;opacity:.9}
+footer a:hover{opacity:1;color:#f0c987}
+.fbrand{display:flex;align-items:center;gap:12px;font-family:Amiri,serif;font-size:25px;color:#fff;margin-bottom:12px}
+.fbrand img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.copy{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;text-align:center;font-size:14px;opacity:.8}
+.float-wa{position:fixed;bottom:22px;inset-inline-start:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px -10px rgba(0,0,0,.45)}
+.overlay{position:fixed;inset:0;background:rgba(30,20,10,.5);z-index:70;opacity:0;pointer-events:none;transition:.25s}
+.overlay.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;inset-inline-end:0;height:100dvh;width:min(430px,94vw);background:var(--paper);z-index:80;transform:translateX(-105%);transition:.3s;display:flex;flex-direction:column;box-shadow:0 0 60px rgba(0,0,0,.25)}
+html[dir=rtl] .drawer{transform:translateX(105%)}
+.drawer.open{transform:translateX(0)!important}
+.drawer header{position:static;display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line);background:#fff}
+.drawer h3{font-family:Amiri,serif;font-size:24px;color:var(--green)}
+.x{background:none;border:0;font-size:26px;cursor:pointer;color:var(--muted);line-height:1}
+.cart-items{flex:1;overflow-y:auto;padding:16px 22px;display:flex;flex-direction:column;gap:14px}
+.ci{display:flex;gap:12px;border:1px solid var(--line);border-radius:16px;padding:12px;background:#fff}
+.ci img{width:66px;height:66px;border-radius:12px;object-fit:cover}
+.ci .inf{flex:1}
+.ci h4{font-size:15px;color:var(--green)}
+.ci .op{font-size:13px;color:var(--muted)}
+.ci .pr{font-weight:800;color:var(--green)}
+.qty{display:flex;align-items:center;gap:9px;margin-top:6px}
+.qty button{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:800;color:var(--green)}
+.qty b{min-width:20px;text-align:center}
+.rm{background:none;border:0;color:#c0392b;cursor:pointer;font-size:13px;font-family:inherit;font-weight:700}
+.empty{text-align:center;color:var(--muted);padding:50px 10px}
+.cart-ft{border-top:1px solid var(--line);padding:18px 22px;background:#fff}
+.cart-ft input,.cart-ft textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;font-family:inherit;font-size:15px;margin-bottom:10px;background:var(--cream)}
+.total{display:flex;justify-content:space-between;font-size:18px;font-weight:800;color:var(--green);margin:8px 0 14px}
+.checkout{width:100%;justify-content:center;font-size:17px;padding:16px}
+.note{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+.toast{position:fixed;bottom:26px;inset-inline-end:26px;z-index:90;background:var(--green);color:#fff;font-weight:700;padding:13px 22px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.4);opacity:0;transform:translateY(14px);transition:.3s;pointer-events:none}
+.toast.show{opacity:1;transform:none}
+@media(max-width:820px){nav{display:none}.story{grid-template-columns:1fr}.story img{height:300px}.hero{min-height:64vh}.brand{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="topbar">كيلو الفطائر المشكلة بـ <b>70 ريال</b> — يُرجى الطلب قبل بيوم</div>
+<header><div class="wrap hbar">
+<a class="brand" href="#"><img src="images/logo.jpg" alt="شعار مخبوزات رحيمة"><span>مخبوزات رحيمة<small>RAHIMA BAKERY · 2021</small></span></a>
+<nav>
+<a href="#cats">التصنيفات</a><a href="#featured">الأكثر طلبًا</a><a href="#menu">المنيو</a><a href="#story">قصتنا</a><a href="#contact">تواصل معنا</a>
+</nav>
+<div class="hactions">
+<a class="icon-btn wa" href="https://wa.me/966555301232" target="_blank" rel="noopener" aria-label="واتساب"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg></a>
+<button class="icon-btn" id="cartBtn" aria-label="سلة التسوق"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="21" r="1.6"/><circle cx="19" cy="21" r="1.6"/><path d="M2.5 3h2l2.6 12.5a2 2 0 0 0 2 1.5h8.7a2 2 0 0 0 2-1.6L21.5 7H6"/></svg><span class="cart-count" id="cartCount" hidden>0</span></button>
+</div>
+</div></header>
+
+<div class="hero">
+<img class="hero-bg" src="images/hero.jpg" alt="صينية ضيافة من مخبوزات رحيمة">
+<div class="wrap"><div class="hero-in">
+<div class="kicker">مخبوزات رحيمة… صُنع بكل حب</div>
+<h1>نُعد لكم أفضل الضيافات لأجمل المناسبات</h1>
+<p>فطائر ومعجنات مشكلة بالكيلو، ورق عنب حامض وحار، حلويات ومخللات وصواني ضيافة مزينة بالورد — من المدينة المنورة، ويُرجى الطلب قبل بيوم.</p>
+<div class="hero-btns"><a class="btn" href="#menu">تسوّق الآن</a><a class="btn ghost" href="#cats">اكتشف التصنيفات</a></div>
+<div class="trust"><span>وثيقة عمل حر</span><span>الطلب قبل بيوم</span><span>المدينة المنورة</span></div>
+</div></div>
+</div>
+
+<section id="cats"><div class="wrap">
+<div class="sec-head"><div class="kicker">تصنيفاتنا</div><h2>تسوّق حسب التصنيف</h2><p>أصنافنا الحقيقية من منيو مخبوزات رحيمة، مرتبة لتختار بسرعة.</p></div>
+<div class="cats" id="catGrid"></div>
+</div></section>
+
+<section id="featured"><div class="wrap">
+<div class="sec-head"><div class="kicker">الأكثر طلبًا</div><h2>مميزات رحيمة</h2><p>الأصناف التي يطلبها زبائننا دائمًا لمناسباتهم.</p></div>
+<div class="grid" id="featuredGrid"></div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+<div class="sec-head"><div class="kicker">المنيو الكامل</div><h2>منيو مخبوزات رحيمة</h2><p>أضف ما يعجبك إلى السلة، وأتمم طلبك عبر واتساب.</p></div>
+<div id="menuSections"></div>
+</div></section>
+
+<section id="story"><div class="wrap story">
+<img src="images/wrapped-tray.jpg" alt="صينية ضيافة مغلفة من مخبوزات رحيمة">
+<div>
+<h2>قصتنا… من 2021</h2>
+<p>مخبوزات رحيمة من المدينة المنورة، نُعد لكم أفضل الضيافات لأجمل المناسبات: فطائر ومعجنات مشكلة، ورق عنب ومحاشي، حلويات ومخللات، وصواني تقديمات مزينة بالورد تُجهز بكل حب.</p>
+<p>كل طلب يُحضّر خصيصًا لك، لذلك يُرجى الطلب قبل بيوم. تابعونا على تيك توك وانستجرام <span dir="ltr">@rahima_bakery2</span> لتشاهدوا أحدث الطلبيات.</p>
+<div class="chips"><span>وثيقة عمل حر</span><span>شهادة شكر — رؤية 2030</span><span>سخانات بوفيه للمناسبات</span></div>
+</div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+<div class="fgrid">
+<div><div class="fbrand"><img src="images/logo.jpg" alt="شعار مخبوزات رحيمة">مخبوزات رحيمة</div><p>نُعد لكم أفضل الضيافات لأجمل المناسبات — صُنع بكل حب في المدينة المنورة.</p></div>
+<div><h4>التصنيفات</h4><div id="footCats"></div></div>
+<div><h4>روابط سريعة</h4><a href="#featured">الأكثر طلبًا</a><a href="#menu">المنيو الكامل</a><a href="#story">قصتنا</a></div>
+<div><h4>تواصل معنا</h4><p>المدينة المنورة</p><p>يُرجى الطلب قبل بيوم</p><a href="https://www.tiktok.com/@rahima_bakery2" target="_blank" rel="noopener">تيك توك <span dir="ltr">@rahima_bakery2</span></a><a href="https://www.instagram.com/rahima_bakery2" target="_blank" rel="noopener">انستجرام <span dir="ltr">@rahima_bakery2</span></a></div>
+</div>
+<div class="copy">© مخبوزات رحيمة — Rahima Bakery · المدينة المنورة</div>
+</div></footer>
+
+<a class="float-wa" href="https://wa.me/966555301232" target="_blank" rel="noopener" aria-label="اطلب عبر واتساب"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg></a>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="سلة التسوق">
+<header><h3>سلة التسوق</h3><button class="x" id="closeCart" aria-label="إغلاق">×</button></header>
+<div class="cart-items" id="cartItems"></div>
+<div class="cart-ft">
+<input id="custName" placeholder="الاسم (اختياري)">
+<textarea id="custNotes" rows="2" placeholder="ملاحظات على الطلب (اختياري)"></textarea>
+<div class="total"><span>الإجمالي</span><span id="cartTotal">0 ريال</span></div>
+<button class="btn wa checkout" id="checkoutBtn">إتمام الطلب عبر واتساب</button>
+<p class="note">يُرجى الطلب قبل بيوم — سيُفتح واتساب برسالة طلبك جاهزة للإرسال.</p>
+</div>
+</aside>
+<div class="toast" id="toast">أُضيف إلى السلة</div>
+
+<script>
+const WA="966555301232";
+const CATS=[
+{id:"pastries",name:"المعجنات",desc:"فطائر مشكلة بالكيلو وأصناف بالحبة",img:"images/mixed-kg.jpg"},
+{id:"sweets",name:"الحلويات",desc:"تشيز كيك وسينابون وفطيرة تفاح وكب كيك",img:"images/assortment.jpg"},
+{id:"warak",name:"ورق العنب والمحاشي",desc:"ورق عنب حامض وحار وفتة ومحاشي مشكلة",img:"images/warak-sour.jpg"},
+{id:"pickles",name:"المخللات",desc:"مخللات بيتية بأنواع مميزة",img:"images/warak-enab.jpg"},
+{id:"trays",name:"صواني الضيافة",desc:"صواني تقديمات وسخانات بوفيه للمناسبات",img:"images/hospitality-tray.jpg"}];
+const P=[
+{id:"mixed-kg",cat:"pastries",name:"فطائر مشكلة",desc:"بيتزا، كرواسون جبنة بيضاء، أقماع باللبنة، فطيرة زعتر، عيش باللحم، فطيرة قرع، محجوبة، فطيرة سبانخ، فطيرة جبنة شيدر",img:"images/mixed-kg.jpg",badge:"الأكثر طلبًا",opts:[{n:"كيلو",p:70},{n:"2 كيلو",p:140},{n:"3 كيلو",p:210}]},
+{id:"musakhan",cat:"pastries",name:"مسخن",desc:"بالحبة",img:"images/mixed-pastries.jpg",opts:[{n:"الحبة",p:2}]},
+{id:"mini-burger",cat:"pastries",name:"ميني برجر",desc:"بالحبة",img:"images/mixed-pastries.jpg",opts:[{n:"الحبة",p:2}]},
+{id:"mantu",cat:"pastries",name:"منتو",desc:"بالحبة",img:"images/mixed-pastries.jpg",opts:[{n:"الحبة",p:2}]},
+{id:"yaghmush",cat:"pastries",name:"يغمش",desc:"بالحبة",img:"images/mixed-pastries.jpg",opts:[{n:"الحبة",p:2}]},
+{id:"mutabbaq",cat:"pastries",name:"مطبق",desc:"بالحبة",img:"images/mixed-pastries.jpg",opts:[{n:"الحبة",p:2}]},
+{id:"jeeb",cat:"pastries",name:"جيب التاجر",desc:"بالحبة",img:"images/mixed-pastries.jpg",opts:[{n:"الحبة",p:2}]},
+{id:"spring-roll",cat:"pastries",name:"سبرينغ رول",desc:"بالحبة",img:"images/mixed-pastries.jpg",opts:[{n:"الحبة",p:2}]},
+{id:"cheesecake",cat:"sweets",name:"تشيز كيك",desc:"فراولة، توت، لوتس، أوريو، بستاشيو — اختر النكهة في ملاحظات الطلب",img:"images/assortment.jpg",badge:"مميز",opts:[{n:"كاسات",p:5},{n:"صينية وسط",p:120}]},
+{id:"cinnabon",cat:"sweets",name:"سينابون",desc:"بالحبة",img:"images/assortment.jpg",opts:[{n:"الحبة",p:5}]},
+{id:"apple-pie",cat:"sweets",name:"فطيرة تفاح",desc:"بالحبة",img:"images/assortment.jpg",opts:[{n:"الحبة",p:2}]},
+{id:"cupcake",cat:"sweets",name:"كب كيك",desc:"شوكولاتة أو فانيلا",img:"images/assortment.jpg",opts:[{n:"حبتين",p:5}]},
+{id:"warak-kg",cat:"warak",name:"ورق عنب",desc:"حامض أو حامض حار — حدد في ملاحظات الطلب",img:"images/warak-sour.jpg",badge:"الأكثر طلبًا",opts:[{n:"كيلو",p:75},{n:"2 كيلو",p:150}]},
+{id:"fatta",cat:"warak",name:"فتة ورق عنب",desc:"فتة ورق العنب الشهية",img:"images/warak-enab.jpg",opts:[{n:"الطلب",p:75}]},
+{id:"mahashi",cat:"warak",name:"محاشي مشكلة",desc:"محاشي مشكلة بالكيلو",img:"images/warak-enab.jpg",opts:[{n:"كيلو",p:90}]},
+{id:"pickles",cat:"pickles",name:"مخللات مشكلة",desc:"مخلل بلح، ليمون بالجزر، باذنجان بالكاجو، أناناس بالرمان، سمبل، أتشار — اختر النوع في ملاحظات الطلب",img:"images/warak-enab.jpg",opts:[{n:"نص كيلو",p:40},{n:"كيلو",p:80}]},
+{id:"tray-big",cat:"trays",name:"صينية ضيافة كبيرة",desc:"صينية تقديمات مزينة بالورد، أكثر من 5 كيلو",img:"images/hospitality-tray.jpg",badge:"للمناسبات",opts:[{n:"صينية",p:400}]},
+{id:"tray-custom",cat:"trays",name:"صينية ضيافة حسب الطلب",desc:"السعر يختلف حسب حجم الصينية — اطلب وحدد الحجم",img:"images/wrapped-tray.jpg",opts:[{n:"السعر عند الطلب",p:0}]},
+{id:"sakhanaat",cat:"trays",name:"سخانات بوفيه",desc:"بوفيه سخانات للمناسبات حسب الطلب",img:"images/eid-orders.jpg",opts:[{n:"السعر عند الطلب",p:0}]},
+{id:"eid",cat:"trays",name:"طلبات العيد والمناسبات",desc:"تجهيز طلبيات العيد والمناسبات بكل حب",img:"images/eid-orders.jpg",opts:[{n:"السعر عند الطلب",p:0}]}];
+const FEATURED=["mixed-kg","warak-kg","cheesecake","tray-big"];
+const sel={};let cart=[];
+try{cart=JSON.parse(localStorage.getItem("rahima-cart")||"[]")}catch(e){cart=[]}
+const fmt=n=>n.toLocaleString("ar-SA")+" ريال";
+function card(p){
+ const o=p.opts.map((x,i)=>`<button class="opt${(sel[p.id]||0)===i?" sel":""}" onclick="pick('${p.id}',${i},this)">${x.n}${x.p?" · "+x.p+" ريال":""}</button>`).join("");
+ const cur=p.opts[sel[p.id]||0];
+ return `<article class="card"><div class="ph">${p.badge?`<span class="badge">${p.badge}</span>`:""}<img src="${p.img}" alt="${p.name}" loading="lazy"></div>
+ <div class="bd"><h3>${p.name}</h3><p class="ds">${p.desc}</p><div class="opts">${o}</div>
+ <div class="ft"><span class="price" id="pr-${p.id}">${cur.p?fmt(cur.p):"السعر عند الطلب"}</span>
+ <button class="add" onclick="addToCart('${p.id}')">أضف للسلة</button></div></div></article>`}
+function pick(id,i,el){sel[id]=i;const p=P.find(x=>x.id===id);
+ el.parentElement.querySelectorAll(".opt").forEach(b=>b.classList.remove("sel"));el.classList.add("sel");
+ document.querySelectorAll("#pr-"+CSS.escape(id)).forEach(e=>e.textContent=p.opts[i].p?fmt(p.opts[i].p):"السعر عند الطلب")}
+document.getElementById("catGrid").innerHTML=CATS.map(c=>`<a class="cat" href="#cat-${c.id}"><img src="${c.img}" alt="${c.name}" loading="lazy"><div><h3>${c.name}</h3><p>${c.desc}</p><span class="go">تسوّق الآن ←</span></div></a>`).join("");
+document.getElementById("footCats").innerHTML=CATS.map(c=>`<a href="#cat-${c.id}">${c.name}</a>`).join("");
+document.getElementById("featuredGrid").innerHTML=FEATURED.map(id=>card(P.find(p=>p.id===id))).join("");
+document.getElementById("menuSections").innerHTML=CATS.map(c=>`
+ <div id="cat-${c.id}" style="padding-top:44px"><div class="sec-head" style="text-align:start;margin-bottom:22px"><h2 style="font-size:32px">${c.name}</h2><p style="margin:4px 0 0">${c.desc}</p></div>
+ <div class="grid">${P.filter(p=>p.cat===c.id).map(card).join("")}</div></div>`).join("");
+function save(){try{localStorage.setItem("rahima-cart",JSON.stringify(cart))}catch(e){}}
+function addToCart(id){const p=P.find(x=>x.id===id),o=p.opts[sel[id]||0];
+ const key=id+"|"+o.n,ex=cart.find(c=>c.key===key);
+ if(ex)ex.qty++;else cart.push({key,id,name:p.name,opt:o.n,price:o.p,qty:1,img:p.img});
+ save();renderCart();toast("أُضيف «"+p.name+"» إلى السلة")}
+function chQty(key,d){const it=cart.find(c=>c.key===key);if(!it)return;it.qty+=d;if(it.qty<1)cart=cart.filter(c=>c.key!==key);save();renderCart()}
+function rmItem(key){cart=cart.filter(c=>c.key!==key);save();renderCart()}
+function renderCart(){
+ const n=cart.reduce((s,c)=>s+c.qty,0),cc=document.getElementById("cartCount");
+ cc.hidden=!n;cc.textContent=n;
+ const box=document.getElementById("cartItems");
+ if(!cart.length){box.innerHTML='<div class="empty">سلتك فارغة<br>أضف من المنيو ما يعجبك</div>'}
+ else box.innerHTML=cart.map(c=>`<div class="ci"><img src="${c.img}" alt="${c.name}"><div class="inf">
+  <h4>${c.name}</h4><div class="op">${c.opt}</div>
+  <div class="pr">${c.price?fmt(c.price*c.qty):"السعر عند الطلب"}</div>
+  <div class="qty"><button onclick="chQty('${c.key}',1)">+</button><b>${c.qty}</b><button onclick="chQty('${c.key}',-1)">−</button>
+  <button class="rm" onclick="rmItem('${c.key}')">حذف</button></div></div></div>`).join("");
+ const total=cart.reduce((s,c)=>s+c.price*c.qty,0);
+ document.getElementById("cartTotal").textContent=fmt(total)}
+function openCart(){document.getElementById("drawer").classList.add("open");document.getElementById("overlay").classList.add("open")}
+function closeCart(){document.getElementById("drawer").classList.remove("open");document.getElementById("overlay").classList.remove("open")}
+document.getElementById("cartBtn").onclick=openCart;
+document.getElementById("closeCart").onclick=closeCart;
+document.getElementById("overlay").onclick=closeCart;
+let toastT;function toast(m){const t=document.getElementById("toast");t.textContent=m;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("show"),2200)}
+document.getElementById("checkoutBtn").onclick=()=>{
+ if(!cart.length){toast("السلة فارغة");return}
+ const name=document.getElementById("custName").value.trim(),notes=document.getElementById("custNotes").value.trim();
+ const total=cart.reduce((s,c)=>s+c.price*c.qty,0);
+ let msg="السلام عليكم مخبوزات رحيمة، أبغى أطلب:\n\n";
+ cart.forEach((c,i)=>{msg+=`${i+1}. ${c.name} (${c.opt}) × ${c.qty} = ${c.price?fmt(c.price*c.qty):"السعر عند الطلب"}\n`});
+ msg+=`\nالإجمالي: ${fmt(total)}`;
+ if(cart.some(c=>!c.price))msg+=" + أصناف بسعر عند الطلب";
+ if(name)msg+=`\nالاسم: ${name}`;
+ if(notes)msg+=`\nملاحظات: ${notes}`;
+ msg+="\n\nيُرجى تأكيد الطلب وموعد الاستلام. شكرًا لكم";
+ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank")};
+renderCart();
+</script>
+</body>
+</html>
