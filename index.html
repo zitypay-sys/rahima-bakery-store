@@ -19,14 +19,14 @@ img{display:block;max-width:100%}
 .topbar{background:var(--green);color:#f3e9d7;text-align:center;padding:8px 16px;font-size:14px;font-weight:500}
 .topbar b{color:#f0c987}
 header{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.hbar{display:flex;align-items:center;gap:18px;padding:12px 0}
-.brand{display:flex;align-items:center;gap:12px;font-family:Amiri,serif;font-size:27px;font-weight:700;color:var(--green)}
-.brand img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.hbar{display:flex;align-items:center;gap:14px;padding:8px 0}
+.brand{display:flex;align-items:center;gap:10px;font-family:Amiri,serif;font-size:24px;font-weight:700;color:var(--green)}
+.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
 .brand small{display:block;font-family:Tajawal;font-size:11px;letter-spacing:2px;color:var(--gold);font-weight:700}
 nav{display:flex;gap:22px;margin-inline-start:auto;font-weight:500}
 nav a:hover{color:var(--green2)}
 .hactions{display:flex;gap:10px;align-items:center}
-.icon-btn{position:relative;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--green);transition:.2s}
+.icon-btn{position:relative;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--green);transition:.2s}
 .icon-btn:hover{border-color:var(--gold)}
 .icon-btn.wa{background:var(--wa);border-color:var(--wa);color:#fff}
 .cart-count{position:absolute;top:-4px;inset-inline-end:-4px;background:var(--gold);color:#fff;font-size:11px;font-weight:800;min-width:20px;height:20px;border-radius:999px;display:flex;align-items:center;justify-content:center;padding:0 5px}
@@ -61,7 +61,7 @@ section{padding:70px 0 10px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:20px}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
 .card:hover{transform:translateY(-4px);box-shadow:0 18px 38px -18px rgba(60,40,15,.35)}
-.card .ph{position:relative;height:205px;overflow:hidden}
+.card .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:#f1e7d6}
 .card .ph img{width:100%;height:100%;object-fit:cover;transition:.5s}
 .card:hover .ph img{transform:scale(1.05)}
 .badge{position:absolute;top:12px;inset-inline-start:12px;background:var(--gold);color:#fff;font-size:12px;font-weight:800;padding:4px 12px;border-radius:999px;z-index:2}
@@ -90,7 +90,7 @@ footer a:hover{opacity:1;color:#f0c987}
 .fbrand{display:flex;align-items:center;gap:12px;font-family:Amiri,serif;font-size:25px;color:#fff;margin-bottom:12px}
 .fbrand img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
 .copy{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;text-align:center;font-size:14px;opacity:.8}
-.float-wa{position:fixed;bottom:22px;inset-inline-start:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px -10px rgba(0,0,0,.45)}
+.float-wa{position:fixed;bottom:20px;inset-inline-start:20px;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px -10px rgba(0,0,0,.45)}
 .overlay{position:fixed;inset:0;background:rgba(30,20,10,.5);z-index:70;opacity:0;pointer-events:none;transition:.25s}
 .overlay.open{opacity:1;pointer-events:auto}
 .drawer{position:fixed;top:0;inset-inline-end:0;height:100dvh;width:min(430px,94vw);background:var(--paper);z-index:80;transform:translateX(-105%);transition:.3s;display:flex;flex-direction:column;box-shadow:0 0 60px rgba(0,0,0,.25)}
@@ -118,6 +118,34 @@ html[dir=rtl] .drawer{transform:translateX(105%)}
 .note{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
 .toast{position:fixed;bottom:26px;inset-inline-end:26px;z-index:90;background:var(--green);color:#fff;font-weight:700;padding:13px 22px;border-radius:999px;box-shadow:0 14px 34px -10px rgba(0,0,0,.4);opacity:0;transform:translateY(14px);transition:.3s;pointer-events:none}
 .toast.show{opacity:1;transform:none}
+
+.burger{display:none}
+.mnav{position:fixed;top:0;inset-inline-start:0;height:100dvh;width:min(300px,85vw);background:var(--paper);z-index:85;transform:translateX(105%);transition:.3s;padding:22px;box-shadow:0 0 60px rgba(0,0,0,.25)}
+html[dir=rtl] .mnav{transform:translateX(105%)}
+.mnav.open{transform:translateX(0)!important}
+.mnav a{display:block;padding:13px 4px;font-weight:700;color:var(--green);border-bottom:1px solid var(--line)}
+.searchbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:26px}
+.searchbar input{flex:1;min-width:220px;max-width:460px;border:1.5px solid var(--line);border-radius:999px;padding:13px 22px;font-family:inherit;font-size:16px;background:#fff}
+.fchips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:34px}
+.fchip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 18px;font-weight:700;cursor:pointer;font-family:inherit;color:var(--muted)}
+.fchip.sel{background:var(--green);border-color:var(--green);color:#fff}
+.banner{position:relative;border-radius:26px;overflow:hidden;color:#fff;min-height:340px;display:flex;align-items:center}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(to left,rgba(20,40,28,.85),rgba(20,40,28,.25))}
+.banner-in{position:relative;z-index:2;padding:44px;max-width:560px}
+.banner h2{font-family:Amiri,serif;font-size:clamp(28px,4vw,40px);margin-bottom:10px}
+.banner p{opacity:.94;margin-bottom:22px}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.feat{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px 22px;text-align:center}
+.feat .ic{width:58px;height:58px;margin:0 auto 14px;border-radius:50%;background:#f4ead6;color:var(--gold);display:flex;align-items:center;justify-content:center}
+.feat h3{color:var(--green);margin-bottom:6px}
+.feat p{color:var(--muted);font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px 22px;text-align:center;position:relative}
+.step .num{width:44px;height:44px;margin:0 auto 14px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;font-size:19px;display:flex;align-items:center;justify-content:center}
+.step h3{color:var(--green);margin-bottom:6px}
+.step p{color:var(--muted);font-size:14px}
+@media(max-width:820px){.burger{display:flex}.hero-in{padding:64px 0}.banner-in{padding:30px 24px}.float-wa{width:52px;height:52px;bottom:16px;inset-inline-start:16px}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}.card .bd{padding:14px}.card h3{font-size:16px}.add{padding:9px 14px}}
 @media(max-width:820px){nav{display:none}.story{grid-template-columns:1fr}.story img{height:300px}.hero{min-height:64vh}.brand{font-size:22px}}
 </style>
 </head>
@@ -129,18 +157,23 @@ html[dir=rtl] .drawer{transform:translateX(105%)}
 <a href="#cats">التصنيفات</a><a href="#featured">الأكثر طلبًا</a><a href="#menu">المنيو</a><a href="#story">قصتنا</a><a href="#contact">تواصل معنا</a>
 </nav>
 <div class="hactions">
+<button class="icon-btn burger" id="burgerBtn" aria-label="القائمة"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <a class="icon-btn wa" href="https://wa.me/966555301232" target="_blank" rel="noopener" aria-label="واتساب"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg></a>
 <button class="icon-btn" id="cartBtn" aria-label="سلة التسوق"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="21" r="1.6"/><circle cx="19" cy="21" r="1.6"/><path d="M2.5 3h2l2.6 12.5a2 2 0 0 0 2 1.5h8.7a2 2 0 0 0 2-1.6L21.5 7H6"/></svg><span class="cart-count" id="cartCount" hidden>0</span></button>
 </div>
 </div></header>
 
+<aside class="mnav" id="mnav" aria-label="قائمة التنقل">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><b style="font-family:Amiri,serif;font-size:22px;color:var(--green)">مخبوزات رحيمة</b><button class="x" id="closeNav" aria-label="إغلاق">×</button></div>
+<a href="#cats">التصنيفات</a><a href="#featured">الأكثر طلبًا</a><a href="#menu">المنيو الكامل</a><a href="#hospitality">الضيافة والمناسبات</a><a href="#story">قصتنا</a><a href="#contact">تواصل معنا</a>
+</aside>
 <div class="hero">
-<img class="hero-bg" src="images/hero.jpg" alt="صينية ضيافة من مخبوزات رحيمة">
+<img class="hero-bg" fetchpriority="high" src="images/hero.jpg" alt="صينية ضيافة من مخبوزات رحيمة">
 <div class="wrap"><div class="hero-in">
 <div class="kicker">مخبوزات رحيمة… صُنع بكل حب</div>
 <h1>نُعد لكم أفضل الضيافات لأجمل المناسبات</h1>
-<p>فطائر ومعجنات مشكلة بالكيلو، ورق عنب حامض وحار، حلويات ومخللات وصواني ضيافة مزينة بالورد — من المدينة المنورة، ويُرجى الطلب قبل بيوم.</p>
-<div class="hero-btns"><a class="btn" href="#menu">تسوّق الآن</a><a class="btn ghost" href="#cats">اكتشف التصنيفات</a></div>
+<p>فطائر بالكيلو، ورق عنب، حلويات وصواني ضيافة مزينة بالورد — من المدينة المنورة.</p>
+<div class="hero-btns"><a class="btn" href="#menu">تسوّقي الآن</a><a class="btn ghost" href="#cats">اكتشفي التصنيفات</a></div>
 <div class="trust"><span>وثيقة عمل حر</span><span>الطلب قبل بيوم</span><span>المدينة المنورة</span></div>
 </div></div>
 </div>
@@ -157,8 +190,36 @@ html[dir=rtl] .drawer{transform:translateX(105%)}
 
 <section id="menu"><div class="wrap">
 <div class="sec-head"><div class="kicker">المنيو الكامل</div><h2>منيو مخبوزات رحيمة</h2><p>أضف ما يعجبك إلى السلة، وأتمم طلبك عبر واتساب.</p></div>
+<div class="searchbar"><input id="searchInput" type="search" placeholder="ابحثي عن منتج… مثال: ورق عنب، تشيز كيك"></div>
+<div class="fchips" id="filterChips"></div>
 <div id="menuSections"></div>
+<p id="noResults" class="empty" hidden>لا توجد منتجات مطابقة لبحثك</p>
 </div></section>
+
+
+<section id="hospitality"><div class="wrap">
+<div class="banner"><img src="images/hospitality-tray.jpg" alt="صينية ضيافة للمناسبات" loading="lazy">
+<div class="banner-in"><h2>الضيافة والمناسبات</h2>
+<p>صواني تقديمات مزينة بالورد وسخانات بوفيه تُجهز حسب طلبك لمناسباتك وزياراتك، بكل حب من مطبخ رحيمة.</p>
+<a class="btn" href="#cat-trays">اطلبي صينيتك</a></div></div>
+</div></section>
+
+<section id="features"><div class="wrap">
+<div class="sec-head"><div class="kicker">لماذا رحيمة؟</div><h2>مميزات مخبوزات رحيمة</h2></div>
+<div class="feats">
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg></div><h3>وثيقة عمل حر</h3><p>نشاط موثّق بوثيقة عمل حر من المدينة المنورة.</p></div>
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3>يُحضّر حسب الطلب</h3><p>كل طلب يُجهز خصيصًا لك، لذلك يُرجى الطلب قبل بيوم.</p></div>
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.6 2.4 5 5.8 5c2 0 3.4 1.1 4.2 2.4h4C14.8 6.1 16.2 5 18.2 5c3.4 0 5.4 3.6 3.8 6.7C19.5 16.4 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg></div><h3>صُنع بكل حب</h3><p>وصفات بيتية وتقديم يليق بضيافتك ومناسباتك.</p></div>
+<div class="feat"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l2.5 5.3 5.5.7-4 4 1 5.7L12 16l-5 2.7 1-5.7-4-4 5.5-.7z"/></svg></div><h3>شهادة شكر</h3><p>حاصلة على شهادة شكر وتقدير ضمن رؤية 2030.</p></div>
+</div></div></section>
+
+<section id="howto"><div class="wrap">
+<div class="sec-head"><div class="kicker">طريقة الطلب</div><h2>اطلبي في ثلاث خطوات</h2></div>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>اختاري منتجاتك</h3><p>تصفحي المنيو وأضيفي ما يعجبك إلى السلة بالخيارات والكميات.</p></div>
+<div class="step"><div class="num">2</div><h3>راجعي سلتك</h3><p>عدّلي الكميات وشاهدي الإجمالي، وأضيفي اسمك وملاحظاتك.</p></div>
+<div class="step"><div class="num">3</div><h3>أتمّي عبر واتساب</h3><p>يُفتح واتساب برسالة طلبك جاهزة، أرسليها وسنؤكد لك الطلب.</p></div>
+</div></div></section>
 
 <section id="story"><div class="wrap story">
 <img src="images/wrapped-tray.jpg" alt="صينية ضيافة مغلفة من مخبوزات رحيمة">
@@ -283,6 +344,38 @@ document.getElementById("checkoutBtn").onclick=()=>{
  msg+="\n\nيُرجى تأكيد الطلب وموعد الاستلام. شكرًا لكم";
  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank")};
 renderCart();
+
+// Mobile nav
+const mnav=document.getElementById("mnav");
+document.getElementById("burgerBtn").onclick=()=>{mnav.classList.add("open");document.getElementById("overlay").classList.add("open")};
+function closeNav(){mnav.classList.remove("open");if(!document.getElementById("drawer").classList.contains("open"))document.getElementById("overlay").classList.remove("open")}
+document.getElementById("closeNav").onclick=closeNav;
+mnav.querySelectorAll("a").forEach(a=>a.onclick=closeNav);
+document.getElementById("overlay").addEventListener("click",closeNav);
+// Search + category filter
+let activeCat="all";
+const norm=t=>t.replace(/[إأآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").trim();
+document.getElementById("filterChips").innerHTML=
+ '<button class="fchip sel" data-cat="all">الكل</button>'+CATS.map(c=>`<button class="fchip" data-cat="${c.id}">${c.name}</button>`).join("");
+document.querySelectorAll(".fchip").forEach(ch=>ch.onclick=()=>{
+ document.querySelectorAll(".fchip").forEach(x=>x.classList.remove("sel"));ch.classList.add("sel");
+ activeCat=ch.dataset.cat;applyFilter()});
+document.getElementById("searchInput").addEventListener("input",applyFilter);
+function applyFilter(){
+ const q=norm(document.getElementById("searchInput").value);
+ let visible=0;
+ document.querySelectorAll("#menuSections > div").forEach(sec=>{
+   const cat=sec.id.replace("cat-","");
+   let secVisible=0;
+   sec.querySelectorAll(".card").forEach(card=>{
+     const text=norm(card.querySelector("h3").textContent+" "+card.querySelector(".ds").textContent);
+     const show=(activeCat==="all"||activeCat===cat)&&(!q||text.includes(q));
+     card.style.display=show?"":"none";if(show)secVisible++;
+   });
+   sec.style.display=secVisible?"":"none";visible+=secVisible;
+ });
+ document.getElementById("noResults").hidden=visible>0;
+}
 </script>
 </body>
 </html>
