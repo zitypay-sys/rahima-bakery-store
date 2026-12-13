@@ -94,8 +94,7 @@ footer a:hover{opacity:1;color:#f0c987}
 .overlay{position:fixed;inset:0;background:rgba(30,20,10,.5);z-index:70;opacity:0;pointer-events:none;transition:.25s}
 .overlay.open{opacity:1;pointer-events:auto}
 .drawer{visibility:hidden;position:fixed;top:0;inset-inline-end:0;height:100dvh;width:min(430px,94vw);background:var(--paper);z-index:80;transform:translateX(-105%);transition:.3s;display:flex;flex-direction:column;box-shadow:0 0 60px rgba(0,0,0,.25)}
-html[dir=rtl] 
-.drawer.open{transform:translateX(0)!important}
+.drawer.open{transform:translateX(0)!important;visibility:visible}
 .drawer header{position:static;display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line);background:#fff}
 .drawer h3{font-family:Amiri,serif;font-size:24px;color:var(--green)}
 .x{background:none;border:0;font-size:26px;cursor:pointer;color:var(--muted);line-height:1}
